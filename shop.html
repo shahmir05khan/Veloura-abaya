@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shop the Collection — Veloura</title>
+<meta name="description" content="Shop the Veloura abaya collection. Elegant modest wear, shipping to the UAE and Pakistan.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/shop.css">
+</head>
+<body data-page="shop">
+
+  <div data-include="partials/header.html"></div>
+
+  <main>
+    <div id="shop-listing">
+      <section class="shop-hero">
+        <div class="container">
+          <span class="eyebrow">The Collection</span>
+          <h1>Shop Veloura</h1>
+        </div>
+      </section>
+
+      <div class="filter-bar">
+        <div class="container" id="filter-bar-inner"></div>
+      </div>
+
+      <section class="shop-grid-section">
+        <div class="container">
+          <div class="result-count" id="result-count"></div>
+          <div class="product-grid shop" id="shop-grid"></div>
+          <div class="empty-state" id="empty-state">No pieces match those filters just yet. Try clearing one to see more of the collection.</div>
+        </div>
+      </section>
+    </div>
+
+    <section class="product-detail" id="product-detail">
+      <div class="container">
+        <a class="back-link" href="shop.html">&larr; Back to Shop</a>
+        <div class="detail-grid">
+          <div class="gallery">
+            <div class="gallery-main" id="gallery-main"></div>
+            <div class="gallery-thumbs" id="gallery-thumbs"></div>
+          </div>
+          <div class="detail-info">
+            <span class="eyebrow" id="detail-meta"></span>
+            <h1 id="detail-name"></h1>
+            <div class="price" id="detail-price"></div>
+            <p class="description" id="detail-desc"></p>
+
+            <div class="size-selector">
+              <span class="filter-label">Select Size</span>
+              <div class="size-options" id="size-options"></div>
+              <a class="size-guide-link" href="size-guide.html">Need help? View our Size Guide &rarr;</a>
+            </div>
+
+            <div class="detail-actions">
+              <a class="btn btn-gold" id="whatsapp-order" href="#" target="_blank" rel="noopener">Order via WhatsApp</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="partials/footer.html"></div>
+
+  <script src="assets/js/include.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/products.js"></script>
+  <script src="assets/js/shop.js"></script>
+</body>
+</html>

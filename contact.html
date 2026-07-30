@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Veloura</title>
+<meta name="description" content="Get in touch with Veloura via WhatsApp, Instagram, or email. Shipping to the UAE and Pakistan.">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/contact.css">
+</head>
+<body data-page="contact">
+
+  <div data-include="partials/header.html"></div>
+
+  <main>
+    <section class="contact-hero">
+      <div class="container">
+        <span class="eyebrow reveal">Get in Touch</span>
+        <h1 class="reveal">We'd Love to Hear From You</h1>
+        <p class="reveal">Questions about sizing, an order, or a custom length — reach us however is easiest for you.</p>
+      </div>
+    </section>
+
+    <section class="contact-main">
+      <div class="container contact-grid">
+        <div class="contact-channels reveal">
+          <a class="channel-card" href="https://wa.me/971000000000" target="_blank" rel="noopener">
+            <span class="channel-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3a9 9 0 0 0-7.8 13.4L3 21l4.7-1.2A9 9 0 1 0 12 3Z"/><path d="M8.3 8.6c.2-.5.5-.5.8-.5h.6c.2 0 .4 0 .6.4.2.5.7 1.6.7 1.7.1.1.1.3 0 .4-.1.2-.1.3-.3.5l-.4.5c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.7c.2.1.4.2.4.4.1.4.1.9-.1 1.3-.2.5-1.1 1-1.6 1-.4.1-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.7-4.4-3.9-.1-.2-1-1.3-1-2.5 0-1.2.6-1.8.8-2Z" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <div>
+              <h3>WhatsApp</h3>
+              <p>Fastest way to reach us — chat with our team directly.</p>
+            </div>
+          </a>
+          <a class="channel-card" href="https://instagram.com/veloura.abr" target="_blank" rel="noopener">
+            <span class="channel-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg>
+            </span>
+            <div>
+              <h3>Instagram</h3>
+              <p>@veloura.abr — new arrivals and behind the scenes.</p>
+            </div>
+          </a>
+          <a class="channel-card" href="mailto:hello@veloura.abr">
+            <span class="channel-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 6.5 8 6 8-6"/></svg>
+            </span>
+            <div>
+              <h3>Email</h3>
+              <p>hello@veloura.abr</p>
+            </div>
+          </a>
+          <div class="shipping-note">Shipping to UAE 🇦🇪 &amp; Pakistan 📦 — delivery times and rates provided at checkout via WhatsApp.</div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form id="contact-form" novalidate>
+            <div class="form-row">
+              <label for="name">Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-row">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-gold">Send Message</button>
+            <div class="form-status" id="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div data-include="partials/footer.html"></div>
+
+  <script src="assets/js/include.js"></script>
+  <script src="assets/js/common.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Dependencies (none currently, but keep this project buildless-friendly)
+node_modules/
+
+# Raw / unprocessed footage — only the optimized, web-ready video and
+# poster (heroveloura-clean.mp4, heroveloura-poster.jpg) should be committed.
+heroveloura.mp4
+*.mov
+*.mkv
+*.avi
+/raw/
+/footage/
+
+# Local editor/tooling cruft
+*.log
+.vscode/
